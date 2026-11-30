@@ -35,15 +35,19 @@ const Skills = () => {
           Web
         </motion.div>
 
-        <Skill name="HTML" x="-22vw" y="2vw" />
-        <Skill name="Javascript" x="20vw" y="8vw" />
-        <Skill name="ReactJS" x="0vw" y="10vw" />
-        <Skill name="NextJS" x="-20vw" y="-15vw" />
-        <Skill name="Laravel" x="30vw" y="-5vw" />
-        <Skill name="Graphics Designing" x="0vw" y="-20vw" />
-        <Skill name="PHP" x="-22vw" y="13vw" />
-        <Skill name="CSS" x="-5vw" y="-10vw" />
-        <Skill name="Tailwind CSS" x="18vw" y="19vw" />
+        <Skill name="TypeScript" x="-18vw" y="2vw" />
+        <Skill name="Postman" x="-38vw" y="-2vw" />
+        <Skill name="Javascript" x="16vw" y="8vw" />
+        <Skill name="Bootstrap" x="16vw" y="-14vw" />
+        <Skill name="ReactJS" x="0vw" y="9vw" />
+        <Skill name="Python" x="0vw" y="17vw" />
+        <Skill name="AI & LLM Engineering" x="-2vw" y="26vw" />
+        <Skill name="NextJS" x="-20vw" y="-12vw" />
+        <Skill name="Laravel" x="32vw" y="-5vw" />
+        <Skill name="Nest.js" x="0vw" y="-22vw" />
+        <Skill name="GO" x="-25vw" y="13vw" />
+        <Skill name="Git" x="-5vw" y="-9vw" />
+        <Skill name="Tailwind CSS" x="26vw" y="19vw" />
       </div>
     </>
   );

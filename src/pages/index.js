@@ -21,9 +21,12 @@ export default function Home() {
         <Layout classname="pt-0 md:pt-16 sm:pt-8">
           <div className="flex items-center justify-between w-full lg:flex-col">
             <div className=" w-1/3 md:w-1/2">
-              <Image src={profilePic} alt="Hasib" className="w-full h-auto lg:hidden md:inline-block md:w-full"
-              priority
-              sizes="(max-width: 768px) 100vw,
+              <Image
+                src={profilePic}
+                alt="Hasib"
+                className="w-full h-auto lg:hidden md:inline-block md:w-full"
+                priority
+                sizes="(max-width: 768px) 100vw,
               (max-width: 1200px) 50vw,
               50vw"
               />
@@ -34,10 +37,10 @@ export default function Home() {
                 className="!text-6xl !text-left xl:!text-5xl lg:!text-center lg:!text-6xl md:!text-5xl sm:!text-3xl"
               />
               <p className=" my-4 text-base font-medium md:text-sm sm:text-xs">
-                As a skilled full-stack developer, I am dedicated to turning
-                ideas into innovative web applications. Explore my latest
-                projects and articles, showcasing my expertise in React.js and
-                web development.
+                As a full-stack developer, I build fast, reliable web
+                applications and AI-powered tools that solve real user problems.
+                Explore my latest projects and shared articles, from scalable
+                ticketing platforms to an AI sales agent.
               </p>
               <div className=" flex items-center self-start mt-2 lg:self-center">
                 <Link

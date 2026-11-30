@@ -14,6 +14,7 @@ import procurementing from "../../public/images/projects/procurementing.jpg";
 import backstage from "../../public/images/projects/backstage.jpg";
 import basicdept from "../../public/images/projects/basicdept.jpg";
 import airtap from "../../public/images/projects/airtap.png";
+import crazychat from "../../public/images/projects/crazychat.png";
 import { motion } from "framer-motion";
 import TransitionEffect from "@/components/TransitionEffect";
 
@@ -195,12 +196,12 @@ const projects = () => {
             </div>
             <div className="col-span-12">
             <FeaturedProject
-                title="Airtap"
-                img={airtap}
-                summary="Airtap is a no-code wallet for Google and Apple, with POS and SaaS in-wallet solutions and API solutions, simplifying customer experience with wallet integrations."
-                link="https://airtap.app/"
-                github="https://airtap.app/"
-                type="Digital Wallet"
+                title="Crazychat"
+                img={crazychat}
+                summary="Crazychat is a dedicated AI sales and support assistant built specifically for businesses."
+                link="https://crazychat.io/"
+                github="https://crazychat.io/"
+                type="AI sales and customer support agent software"
               />
             </div>
             <div className="col-span-6 sm:col-span-12">
@@ -232,6 +233,16 @@ const projects = () => {
                 link="https://ableton-clone-pi.vercel.app/"
                 github="https://github.com/Chipsii/ableton-clone"
                 type="Side Project"
+              />
+            </div>
+            <div className="col-span-6 sm:col-span-12">
+              <Project
+                title="Airtap"
+                img={airtap}
+                summary="Airtap is a no-code wallet for Google and Apple, with POS and SaaS in-wallet solutions and API solutions, simplifying customer experience with wallet integrations."
+                link="https://airtap.app/"
+                github="https://airtap.app/"
+                type="Digital Wallet"
               />
             </div>
           </div>

@@ -106,7 +106,7 @@ const NavBar = () => {
           <GithubIcon />
         </motion.a>
         <motion.a
-          href="https://www.linkedin.com/in/hasib-hossain-6ab761260/"
+          href="https://www.linkedin.com/in/hasibulhossainhasib/"
           target={"_blank"}
           whileHover={{ y: -2 }}
           whileTap={{ scale: 0.9 }}
@@ -123,7 +123,7 @@ const NavBar = () => {
         >
           <PinterestIcon />
         </motion.a>
-        <motion.a
+        {/* <motion.a
           href="https://dribbble.com/Chipss"
           target={"_blank"}
           whileHover={{ y: -2 }}
@@ -131,7 +131,7 @@ const NavBar = () => {
           className="w-6 ml-3"
         >
           <DribbbleIcon />
-        </motion.a>
+        </motion.a> */}
 
         <button
           onClick={() => setMode(mode === "light" ? "dark" : "light")}

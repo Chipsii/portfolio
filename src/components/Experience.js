@@ -54,6 +54,16 @@ const Experience = () => {
 
         <ul className=" w-full flex flex-col items-start justify-between ml-4 xs:ml-2">
           <Details
+            position="Full-Stack Developer"
+            company="Techynaf"
+            companyLink="https://techynaf.com/"
+            time="2023-Present"
+            address="Toronto, Canada"
+            work="Created engaging and responsive website designs with that increased website traffic.
+                    Streamlined CSS styling process with Sass to reduce production time."
+          />
+          
+          <Details
             position="Front-end Web Developer"
             company="PixelIT Institute"
             companyLink="https://www.pixelitinst.com/"
@@ -62,26 +72,6 @@ const Experience = () => {
             work="Worked on a team responsible for developing new features for PixelIT's API,
                     including improving the response, mobile-friendly design and 
                     developing new features for sensible website navigation and visualization."
-          />
-
-          <Details
-            position="Teaching Assistant"
-            company="Oxysome"
-            companyLink="https://www.facebook.com/OxysomeGaming/"
-            time="2019-2022"
-            address="Dhaka, Bangladesh"
-            work="Assisted in teaching a course on computer programming, held office hours to help students with assignments, 
-                    and graded exams and assignments."
-          />
-
-          <Details
-            position="Full-Stack Developer"
-            company="Techynaf"
-            companyLink="https://techynaf.com/"
-            time="2023-Present"
-            address="Toronto, Canada"
-            work="Created engaging and responsive website designs with that increased website traffic.
-                    Streamlined CSS styling process with Sass to reduce production time."
           />
         </ul>
       </div>
